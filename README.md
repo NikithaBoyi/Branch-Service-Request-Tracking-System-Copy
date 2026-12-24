@@ -157,30 +157,13 @@ BranchServiceRequestTracking/
 
 Apex tests are used to verify business logic, SLA calculations, escalation handling, and request closure validations.
 
-## Deployment
+## Deployment Status
 
-The project can be deployed using Salesforce CLI.
+The project is currently developed in a Salesforce development environment using Salesforce Lightning Experience, Flow Builder, Apex, and Salesforce Object Manager.
 
-**Step 1: Authenticate with Salesforce**
+Deployment to another Salesforce organization has not yet been performed.
 
-```bash
-sf org login web --alias meridian
-```
-
-**Step 2: Deploy the project**
-
-```bash
-sf project deploy start --target-org meridian
-```
-
-**Step 3: Run Apex tests**
-
-```bash
-sf apex run test --target-org meridian --code-coverage --result-format human
-```
-
-**Note:** Queue members, queue IDs used in assignment flows, record IDs used in registration flows, and tests that depend on existing org data must be configured for the target Salesforce organization before deployment.
-
+Future deployment will require configuring the target organization's objects, fields, permission sets, queues, flows, and other required metadata.
 ## Known Issues and Improvements
 
 The following items require further attention:
